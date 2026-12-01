@@ -1,5 +1,10 @@
+
 # 💫 About Me:
-<br>i am full stack developer 
+👨‍💻 Full Stack Developer passionate about building web applications.<br>
+🌱 Currently learning and exploring new technologies.<br>
+💡 Interested in Web Development, Backend Development and Software Engineering.<br>
+🛠️ Skilled in Java, JavaScript, Angular, React, Node.js, MongoDB, MySQL and ASP.NET.<br>
+🚀 Always ready to learn, improve my skills and build real-world projects.
 
 
 ## 🌐 Socials:
